@@ -1,0 +1,14 @@
+inventory
+inventory.exe
+checker
+checker.exe
+checker.c
+runs/
+tests/
+stress-tests/
+.idea/
+cmake-build-*/
+*.bak-*
+test-report-*.md
+assignment.pdf
+README.md
